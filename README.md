@@ -6,7 +6,7 @@
 
 **让 AI 先想清楚，再写代码。**
 
-基于 [Antigravity Workflow System](https://github.com/Haaaiawd/Antigravity-Workflow-System) 的结构化工作流框架，包含 **8 个工作流命令** + **8 个专业技能** + **编码规范**，覆盖从"我有个模糊想法"到"代码上线"的完整生命周期。
+基于 [Antigravity Workflow System](https://github.com/Haaaiawd/Antigravity-Workflow-System) 的结构化工作流框架，包含 **9 个工作流命令** + **8 个专业技能** + **编码规范**，覆盖从"我有个模糊想法"到"代码上线"的完整生命周期。
 
 ---
 
@@ -68,7 +68,7 @@ AI 会自动执行 `/quickstart` 流程，诊断你的项目状态，然后一�
 
 ---
 
-## 📋 8 个命令速查表
+## 📋 9 个命令速查表
 
 ### 🏗️ 核心流程（从想法到代码）
 
@@ -87,6 +87,7 @@ AI 会自动执行 `/quickstart` 流程，诊断你的项目状态，然后一�
 | `/change` | 项目进行中，小修改 | 安全地微调已有任务 | "把登录页的错误提示改改" |
 | `/explore` | 需要调研 | 结构化的技术调研 | "调研一下用什么数据库" |
 | `/challenge` | 架构确定前 | 质疑架构，找漏洞 | "挑战一下这个设计" |
+| `/refactor` | 代码臃肿 / 技术债 | 诊断→方案→重构→验证 | "帮我重构这个项目" |
 
 ---
 
@@ -129,7 +130,7 @@ AI:  小改动 → /change    大功能 → /genesis
 │   ├── rules/
 │   │   ├── agents.md                # 🧠 AI 的"锚点"
 │   │   └── coding-rules.md          # 编码规范
-│   ├── workflows/                   # 8 个工作流
+│   ├── workflows/                   # 9 个工作流
 │   │   ├── quickstart.md            # 自动导航
 │   │   ├── genesis.md               # 想法 → 架构
 │   │   ├── blueprint.md             # 架构 → 任务
@@ -137,7 +138,8 @@ AI:  小改动 → /change    大功能 → /genesis
 │   │   ├── scout.md                 # 探测遗留代码
 │   │   ├── change.md                # 微调任务
 │   │   ├── explore.md               # 技术调研
-│   │   └── challenge.md             # 设计审查
+│   │   ├── challenge.md             # 设计审查
+│   │   └── refactor.md              # 重构现有项目
 │   └── skills/                      # 8 个专业技能
 │       ├── concept-modeler/         # 领域建模
 │       ├── spec-writer/             # PRD 撰写

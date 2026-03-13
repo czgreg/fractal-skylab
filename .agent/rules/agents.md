@@ -79,6 +79,7 @@
 | `/change` | 微调已有任务 | 更新 TASKS + CHANGELOG |
 | `/explore` | 技术调研 | 探索报告 |
 | `/challenge` | 决策前质疑 | `07_CHALLENGE_REPORT.md` |
+| `/refactor` | 代码臃肿 / 技术债清理 | 诊断报告 + 重构后的代码 |
 
 ---
 
@@ -92,7 +93,7 @@
 |---|---|---|
 | **后端** | Python + **FastAPI** | 统一技术栈，轻量项目单文件即可 |
 | **数据库** | **SQLite** | 零部署、单文件 |
-| **前端** | **Vue 3 CDN 引入** 或 Jinja2 模板 | 不需要 Vite/Node |
+| **前端** | **Vite + React** 或 Jinja2 模板 | 轻量项目可用模板渲染 |
 | **部署** | `python main.py` | 不需要 Docker |
 
 ### 🟡 标准档（完整产品，1-4 周）— 默认选择
@@ -101,7 +102,7 @@
 |---|---|---|
 | **后端框架** | Python + **FastAPI** | Python 3.11+, FastAPI 0.100+ |
 | **后端 ORM** | SQLAlchemy + Alembic | SQLAlchemy 2.0+ |
-| **前端框架** | **Vue 3 + Vite + TypeScript** | Vue 3.3+, Vite 5+ |
+| **前端框架** | **React + Vite + TypeScript** | React 19+, Vite 6+ |
 | **数据库** | **PostgreSQL** | 15+ |
 | **部署** | **Docker Compose** | - |
 
@@ -115,7 +116,7 @@
 |--------|---------| 
 | **后端** | FastAPI（所有档位） |
 | **ORM** | SQLAlchemy（所有档位） |
-| **前端** | Vue 体系（CDN → Vite 工程化，渐进升级） |
+| **前端** | React 体系（Vite 工程化，AI 生成代码质量最优） |
 | **语言** | 后端 Python，前端 TypeScript（标准档+） |
 
 ---
