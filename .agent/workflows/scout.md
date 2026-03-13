@@ -60,12 +60,11 @@ Scout 的发现将作为**输入**反馈给 Architectural Overview。
 
 **目标**: 追踪进程间通信和契约状态。
 
-1.  **调用技能**: `runtime-inspector`
-2.  **执行步骤**:
+1.  **执行步骤**:
     - 识别所有入口点 (main 函数)
     - 追踪进程生成链 (spawn/fork)
     - 检测 IPC 通道和协议定义
-3.  **输出要点**:
+2.  **输出要点**:
     - Process Roots 和 Spawning Chains
     - Contract Status (Strong / Weak / None)
     - ⚠️ 标记僵尸进程和协议漂移风险
