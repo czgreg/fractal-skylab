@@ -43,10 +43,37 @@
 
 ## 🌳 项目结构 (Project Tree)
 
-> **注意**: 此部分由 `/genesis` 维护。
+> **注意**: 此部分由 `/genesis` 维护，以下为标准目录规范。
+
+### 前后端分离项目（Monorepo）
 
 ```text
-(等待 Genesis 初始化结构树...)
+项目根目录/
+├── .agent/              # AI 工作流配置
+├── genesis/             # 架构文档（版本化）
+│   └── v{N}/
+├── backend/             # 后端（FastAPI）
+│   ├── src/
+│   ├── tests/
+│   ├── requirements.txt
+│   └── Dockerfile
+├── frontend/            # 前端（React + Vite）
+│   ├── src/
+│   ├── package.json
+│   └── Dockerfile
+├── docker-compose.yml   # 一键启动前后端
+└── README.md
+```
+
+### 纯后端/纯脚本项目
+
+```text
+项目根目录/
+├── .agent/
+├── genesis/
+├── src/
+├── tests/
+└── README.md
 ```
 
 ---
